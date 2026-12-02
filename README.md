@@ -204,6 +204,11 @@ Vérifications de l’API publique dans Microsoft Edge le 11 novembre 2026 : **r
 - Smartphone physique : essai sur iPhone X/Safari consigné ci-dessus ; les autres appareils restent non vérifiés.
 - Le jeu a été testé sur Chrome et Edge. Les autres navigateurs n'ont pas été testé.
 
+## Corrections et ajustements
+
+Corrections effectuées : le ReadMe généré par l'IA était trop dense et trop technique. Le choix a été fait de l'alléger et de le simplifier en le réécrivant à la main.
+Situation avant le changement : ReadMe trop technique et trop riche.
+Situation après le changement : ReadMe plus léger, plus compréhensible et plus agréable à lire.
 
 ## Publication sur GitHub Pages
 Le code source est déposé dans [IbraHEG/Code_secret](https://github.com/IbraHEG/Code_secret). Le jeu est publié sur [GitHub Pages](https://ibraheg.github.io/Code_secret/).
